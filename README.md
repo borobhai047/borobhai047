@@ -1,157 +1,72 @@
-<!-- Typing animation GIF -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=600&color=00FFAA&width=800&lines=Hi,+I'm+Asfi+Ahmed+👋;Network+Engineer+in+Training+%7C+Cybersecurity+%7C+GRC+Focused;Building+Enterprise+IT+and+Security+Systems" alt="Typing SVG"/>
-</p>
+<p align="center"><img src="assets/portfolio-banner.svg" alt="Asfi Ahmed | Network Engineering, Cybersecurity and GRC" width="100%"></p>
 
-# 🛡️ About Me
+<p align="center"><a href="https://www.linkedin.com/in/asfi-ahmed/">LinkedIn</a> · <a href="https://github.com/borobhai047?tab=repositories">Repositories</a> · <a href="#featured-engineering-project">Featured project</a> · <a href="#security-and-governance-case-studies">Security case studies</a></p>
 
-I am an IT graduate specializing in **Information Assurance and Security**, currently building a structured career path in:
+## Engineering at the intersection of infrastructure and security
 
-> 🌐 Network Engineering  
-> 🛡️ Cybersecurity (SOC + GRC Foundations)
+I am an ICT graduate of International Islamic University Malaysia (IIUM), specializing in Information Assurance & Security. My portfolio focuses on enterprise network engineering, defensive cybersecurity and governance, risk & compliance (GRC).
 
-My focus is on understanding how real enterprise systems are designed, secured, and operated — from both a **network infrastructure** and **security governance** perspective.
+I build simulated enterprise environments, document design decisions, test network behavior and connect technical controls to business risk. My current priority is developing independently verifiable CCNA-level engineering competency.
 
-I am actively developing hands-on capability in enterprise-grade environments through structured portfolio projects that simulate real-world IT operations.
+## Featured engineering project
 
----
+### [NexaBank Enterprise Network](https://github.com/borobhai047/NexaBank-Enterprise-Network)
 
-## 🎯 Core Skill Development Tracks
+**Multi-site banking network simulation · Cisco Packet Tracer · Active development**
 
-### 🌐 Network Engineering Track (Primary Technical Focus)
-- Cisco CCNA-level networking concepts (routing, switching, subnetting)
-- VLAN design and inter-VLAN routing
-- ACL-based traffic filtering and segmentation
-- Network troubleshooting using Nmap and packet analysis
-- Enterprise LAN architecture and DMZ design concepts
+[![Project topology](https://raw.githubusercontent.com/borobhai047/NexaBank-Enterprise-Network/main/Phase-1-Design/NexaBank_Topology_v1.png)](https://github.com/borobhai047/NexaBank-Enterprise-Network)
 
-### 🛡️ Cybersecurity & GRC Track (Security Focus)
-- ISO/IEC 27001 risk assessment and control mapping
-- NIST Cybersecurity Framework (CSF) implementation
-- Vulnerability assessment and CVE analysis
-- Security hardening (SSH, port security, service control)
-- Business Continuity & Disaster Recovery (BCDR)
+| Design scope | Engineering coverage |
+| --- | --- |
+| Three simulated sites, approximately 500 staff | Segmentation, IP addressing, routing and switching |
+| Head office, branches and WAN | RSTP, LACP, OSPF, NAT and IP services |
+| Security and management planes | ACLs, DMZ, DHCP snooping, DAI, AAA, SSH and firewall design |
 
-### 🔄 Integration Goal
-Building a unified understanding of **how networks are built and how they are secured in real enterprise environments**.
+**Progress:** 17 of 33 labs historically reported complete; evidence reconciliation and independent competency assessment are in progress. Branch connectivity is the next planned phase.
 
----
+[Explore the project, roadmap and evidence →](https://github.com/borobhai047/NexaBank-Enterprise-Network)
 
-## 🏢 Enterprise Lab Environment (ETP Simulation)
+## Security and governance case studies
 
-All projects are part of a structured enterprise simulation:
+Endpoint Technologies PLC (ETP) is a separate simulated enterprise environment used to explore the security lifecycle from risk identification to technical controls and assessment.
 
-> **Endpoint Technologies PLC (ETP)** — A mid-sized IT services company
+| Case study | Portfolio focus |
+| --- | --- |
+| [01 · ISO/IEC 27001 risk assessment](https://github.com/borobhai047/Project-1-ISO-IEC-27001-Risk-Assessment-Report-ETP) | Asset inventory, risk register, treatment planning |
+| [02 · NIST CSF mapping](https://github.com/borobhai047/Project-2-nist-csf-mapping-ETP) | Control mapping, maturity assessment, gap analysis |
+| [03 · Secure network design](https://github.com/borobhai047/Project-3-Secure-Network-Design-Implementation-of-ETP) | VLANs, ACLs, DMZ, secure administration |
+| [04 · Vulnerability assessment](https://github.com/borobhai047/Project-4---ETP-Vulnerability-Assessment-) | Service enumeration, CVE correlation, risk-based remediation |
 
-This environment is used to simulate real-world IT infrastructure and cybersecurity operations.
+Business continuity and disaster recovery are complementary learning areas; a standalone public case study is not yet linked.
 
----
+## Technical focus
 
-## 🧭 Learning Progression
+| Domain | Topics and tools explored |
+| --- | --- |
+| Enterprise networking | Cisco IOS, Packet Tracer, IPv4 subnetting, VLANs, STP, EtherChannel, OSPF |
+| Network security | ACLs, segmentation, SSH, AAA, DHCP snooping, DAI, zone-based firewall |
+| Defensive security | Nmap, Wireshark fundamentals, vulnerability assessment |
+| Governance and assurance | ISO/IEC 27001, NIST CSF, risk treatment, BCDR |
+| Systems | Active Directory, VirtualBox, PowerShell |
+| Documentation | draw.io, Git, technical reports and verification records |
 
-This portfolio follows a real enterprise security lifecycle:
+## Earlier projects
 
-- **Project 1:** ISO 27001 Risk Assessment (Identify risks)
-- **Project 2:** NIST CSF Mapping (Align controls to frameworks)
-- **Project 3:** Secure Network Design (Implement infrastructure)
-- **Project 4:** Vulnerability Assessment (Detect weaknesses)
-- **Project 5:** BCDR Planning (Operational resilience)
+| Project | Area |
+| --- | --- |
+| [Active Directory home lab](https://github.com/borobhai047/-Basic-Home-Lab-Running-Active-Directory-Oracle-VirtualBox-Add-Users-w-PowerShell) | Windows infrastructure and automation |
+| [Halal MeatChain DApp](https://github.com/borobhai047/Halal-MeatChain-DApp-Using-Solidity-BlockChain-Project-) | Educational blockchain prototype |
+| [Point of sale system](https://github.com/borobhai047/A-Point-of-Sale-System) · [Fitness center management](https://github.com/borobhai047/Final-Project-Group_2) | Academic group application development |
+| [Coffee landing page](https://github.com/borobhai047/Coffee-Landing-Page) · [Hoodie shop landing page](https://github.com/borobhai047/Hoodie-shop-landing-page-) | HTML/CSS fundamentals |
+| [Business case](https://github.com/borobhai047/TECHNOPRENEURSHIP-Business-Case-Paper) · [IT project management](https://github.com/borobhai047/PMIT-Project-Management-in-IT-) | Academic business and project documentation |
 
-Each project builds on the previous one to simulate a complete enterprise IT security program.
+## Engineering principles
 
----
-
-## 🏗️ Enterprise Security Case Studies
-
-### 🔐 Project 1 — ISO 27001 Risk Assessment
-📌 Identified enterprise risks and built structured risk register  
-📌 Mapped risks to ISO/IEC 27001 framework  
-
----
-
-### 📊 Project 2 — NIST CSF Mapping & Maturity Model
-📌 Mapped security controls to NIST CSF  
-📌 Performed maturity assessment and gap analysis  
+- Separate intended production design from simulator-supported behavior.
+- Prefer reproducible configurations and verification evidence over unsupported claims.
+- Treat security controls as responses to identifiable business and technical risks.
+- Distinguish laboratory exposure from independently assessed competency.
 
 ---
 
-### 🌐 Project 3 — Secure Enterprise Network Design
-📌 Designed VLAN-based segmented network  
-📌 Implemented ACLs, SSH security, and DMZ architecture  
-
----
-
-### 🔍 Project 4 — Vulnerability Assessment & CVE Mapping
-📌 Performed Nmap service enumeration  
-📌 Identified exposed services and mapped CVEs  
-📌 Connected vulnerabilities to enterprise risk register  
-
----
-
-### 🛡️ Project 5 — Business Continuity & Disaster Recovery (BCDR)
-📌 Designed recovery plans with RTO/RPO models  
-📌 Created incident response and backup strategies  
-
----
-
-## 🧰 Tools & Technologies
-
-### Networking & Infrastructure
-- Cisco Packet Tracer concepts
-- Nmap (Network scanning & service detection)
-- Packet analysis (Wireshark fundamentals)
-
-### Cybersecurity & GRC
-- ISO/IEC 27001 framework
-- NIST Cybersecurity Framework (CSF)
-- CVE database analysis
-- Risk management methodologies
-
-### Security Operations Concepts
-- Vulnerability assessment workflows
-- Network segmentation and defense design
-- Incident response and recovery planning
-
----
-
-## 📌 What This Portfolio Represents
-
-This is not a collection of random projects.
-
-It represents a **complete enterprise IT and cybersecurity simulation**, combining:
-
-- Network Engineering fundamentals
-- Cybersecurity defense thinking
-- Risk and compliance frameworks
-- Operational resilience planning
-
-Together, they demonstrate how enterprise systems are:
-
-> Built → Secured → Tested → Managed → Recovered
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=asfi-ahmed&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asfi-ahmed&layout=compact&theme=radical)
-
-</p>
-
----
-
-## 🤝 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/asfi-ahmed/  
-- Email: asfiuia18@gmail.com  
-- GitHub: https://github.com/asfi-ahmed  
-
----
-
-## ⚡ Final Note
-
-I am actively building expertise in **enterprise networking and cybersecurity**, with a focus on real-world infrastructure design, security implementation, and risk-based thinking.
-
-My goal is to become a **Network & Security Engineer** capable of understanding both infrastructure and security as a unified discipline.
+<p align="center"><strong>Design with intent. Validate with evidence. Document with clarity.</strong></p>
